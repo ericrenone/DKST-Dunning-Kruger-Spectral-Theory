@@ -1,1 +1,1 @@
-# -DKST-Dunning-Kruger-Spectral-Theory
+# DKST-Dunning-Kruger-Spectral-Theory
